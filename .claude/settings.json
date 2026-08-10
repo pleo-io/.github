@@ -1,0 +1,16 @@
+{
+  "github": {
+    "repositories": [
+      {
+        "owner": "pleo-io",
+        "repo": ".github",
+        "access": "read"
+      },
+      {
+        "owner": "pleo-io",
+        "repo": "mail-templates",
+        "access": "read"
+      }
+    ]
+  }
+}
